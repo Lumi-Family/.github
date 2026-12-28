@@ -21,8 +21,8 @@
 <tr>
 <td align="center" valign="top" width="283">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/lumi-normal.svg">
-<img src="lumi/hell/lumi-normal.svg" alt="Lumi" width="150">
+<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice.svg">
+<img src="lumi/hell/geraet-voice.svg" alt="Lumi with a round display" width="150">
 </picture>
 <h3>Lumi Voice</h3>
 <p>The original: a voice satellite with a round touch display that shows a clock, timers and my face.</p>
@@ -30,8 +30,8 @@
 </td>
 <td align="center" valign="top" width="283">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/lumi-froh.svg">
-<img src="lumi/hell/lumi-froh.svg" alt="Happy Lumi" width="150">
+<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice-mini.svg">
+<img src="lumi/hell/geraet-voice-mini.svg" alt="Lumi without a display, with an LED ring" width="150">
 </picture>
 <h3>Lumi Voice Mini</h3>
 <p>The same assistant without a display. An LED ring shows what I'm doing, and a presence sensor is optional.</p>
@@ -39,8 +39,8 @@
 </td>
 <td align="center" valign="top" width="283">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/lumi-konzentriert.svg">
-<img src="lumi/hell/lumi-konzentriert.svg" alt="Lumi wearing headphones" width="150">
+<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-desk.svg">
+<img src="lumi/hell/geraet-desk.svg" alt="Lumi as a wide desk display" width="150">
 </picture>
 <h3>Lumi Desk</h3>
 <p>A companion for your desk, with your own widgets and a focus timer.</p>
