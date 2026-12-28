@@ -11,7 +11,7 @@
 
 <p><b>Sprachbegleiter für Home Assistant, mit Gesicht.</b></p>
 
-<p>Du baust mich selbst, spielst mich im Browser auf und sprichst mit deinem Zuhause.<br>Ohne App und ohne Konto bei mir. Wo deine Sprache verarbeitet wird, bestimmt dein Home Assistant.</p>
+<p>Du baust mich selbst, flashst mich im Browser und sprichst mit deinem Zuhause.<br>Ohne App und ohne Konto bei mir. Wo deine Sprache verarbeitet wird, bestimmt dein Home Assistant.</p>
 
 </div>
 
@@ -26,7 +26,7 @@
 </picture>
 <h3>Lumi Voice</h3>
 <p>Das Original: ein Sprachsatellit mit rundem Touchdisplay, das Uhr, Timer und mein Gesicht zeigt.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi">Aufspielen</a></p>
+<p><a href="https://github.com/mohoel/home-assistant-voice-display"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi">Flashen</a></p>
 </td>
 <td align="center" valign="top" width="283">
 <picture>
@@ -35,7 +35,7 @@
 </picture>
 <h3>Lumi Voice Mini</h3>
 <p>Derselbe Assistent ohne Display. Ein LED-Ring zeigt, was ich gerade tue, ein Präsenzmelder ist optional.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display/blob/main/README.de.md#varianten"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi-devkit">Aufspielen</a></p>
+<p><a href="https://github.com/mohoel/home-assistant-voice-display/blob/main/README.de.md#varianten"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi-devkit">Flashen</a></p>
 </td>
 <td align="center" valign="top" width="283">
 <picture>
