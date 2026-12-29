@@ -44,7 +44,7 @@ def voice():  # rundes Display mit Gesicht
     return (koerper(38, 53, 98) + kreis(M, 91, 53, "url(#huelle)") + kreis(M, 91, 43, DISPLAY) + gesicht(M, 85))
 
 
-def mini():  # kein Display: ein Licht laeuft um den LED-Ring
+def ohne_display():  # kein Display: ein Licht laeuft um den LED-Ring
     s = koerper(50, 46, 104) + kreis(M, 97, 46, "url(#huelle)")
     s += f'<circle cx="{M}" cy="97" r="30" fill="none" stroke="{DISPLAY}" stroke-width="15"/>'
     for i in range(8):  # acht LEDs, der Schweif wird nach hinten dunkler
@@ -81,6 +81,6 @@ def datei(name, inhalt, hell):
 
 
 ziel = Path(__file__).resolve().parent.parent / "profile" / "lumi"
-for d, name, f in [("voice", "Lumi Voice", voice), ("voice-mini", "Lumi Voice Mini", mini), ("desk", "Lumi Desk", desk)]:
+for d, name, f in [("voice", "Lumi Voice", voice), ("voice-ohne-display", "Lumi Voice ohne Display", ohne_display), ("desk", "Lumi Desk", desk)]:
     for grund in ("hell", "dunkel"):
         (ziel / grund / f"geraet-{d}.svg").write_text(datei(name, f(), grund == "hell"))

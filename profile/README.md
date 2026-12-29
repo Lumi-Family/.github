@@ -19,25 +19,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="283">
+<td align="center" valign="top" width="425">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice.svg">
-<img src="lumi/hell/geraet-voice.svg" alt="Lumi with a round display" width="150">
+<img src="lumi/hell/geraet-voice.svg" alt="Lumi Voice with a round display" width="150">
+</picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice-ohne-display.svg">
+<img src="lumi/hell/geraet-voice-ohne-display.svg" alt="Lumi Voice without a display, with an LED ring" width="150">
 </picture>
 <h3>Lumi Voice</h3>
-<p>The original: a voice satellite with a round touch display that shows a clock, timers and my face.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display"><b>View project</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi">Flash it</a></p>
+<p>A voice satellite you build yourself, with a round touch display or without one. Without it, an LED ring shows what I'm doing, and you can add a presence sensor.</p>
+<p><a href="https://github.com/mohoel/home-assistant-voice-display"><b>View project</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/">Flash it</a></p>
 </td>
-<td align="center" valign="top" width="283">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice-mini.svg">
-<img src="lumi/hell/geraet-voice-mini.svg" alt="Lumi without a display, with an LED ring" width="150">
-</picture>
-<h3>Lumi Voice Mini</h3>
-<p>The same assistant without a display. An LED ring shows what I'm doing, and a presence sensor is optional.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display#variants"><b>View project</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi-devkit">Flash it</a></p>
-</td>
-<td align="center" valign="top" width="283">
+<td align="center" valign="top" width="425">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-desk.svg">
 <img src="lumi/hell/geraet-desk.svg" alt="Lumi as a wide desk display" width="150">
@@ -77,7 +72,7 @@
 </tr>
 </table>
 
-Out of the box, the devices use the same colors. On Lumi Voice's round display you see just my face, not the whole robot.
+Out of the box, the devices use the same colors.
 
 ## Join in
 

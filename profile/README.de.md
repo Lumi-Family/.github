@@ -19,25 +19,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="283">
+<td align="center" valign="top" width="425">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice.svg">
-<img src="lumi/hell/geraet-voice.svg" alt="Lumi mit rundem Display" width="150">
+<img src="lumi/hell/geraet-voice.svg" alt="Lumi Voice mit rundem Display" width="150">
+</picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice-ohne-display.svg">
+<img src="lumi/hell/geraet-voice-ohne-display.svg" alt="Lumi Voice ohne Display, mit LED-Ring" width="150">
 </picture>
 <h3>Lumi Voice</h3>
-<p>Das Original: ein Sprachsatellit mit rundem Touchdisplay, das Uhr, Timer und mein Gesicht zeigt.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi">Flashen</a></p>
+<p>Ein Sprachsatellit zum Selberbauen, mit rundem Touchdisplay oder ohne. Ohne Display zeigt ein LED-Ring, was ich gerade tue, auf Wunsch mit Präsenzmelder.</p>
+<p><a href="https://github.com/mohoel/home-assistant-voice-display/blob/main/README.de.md"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/">Flashen</a></p>
 </td>
-<td align="center" valign="top" width="283">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-voice-mini.svg">
-<img src="lumi/hell/geraet-voice-mini.svg" alt="Lumi ohne Display, mit LED-Ring" width="150">
-</picture>
-<h3>Lumi Voice Mini</h3>
-<p>Derselbe Assistent ohne Display. Ein LED-Ring zeigt, was ich gerade tue, ein Präsenzmelder ist optional.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display/blob/main/README.de.md#varianten"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/#lumi-devkit">Flashen</a></p>
-</td>
-<td align="center" valign="top" width="283">
+<td align="center" valign="top" width="425">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="lumi/dunkel/geraet-desk.svg">
 <img src="lumi/hell/geraet-desk.svg" alt="Lumi als breites Tischdisplay" width="150">
@@ -77,7 +72,7 @@
 </tr>
 </table>
 
-Ab Werk gelten auf den Geräten dieselben Farben. Auf dem runden Display von Lumi Voice siehst du nur mein Gesicht, nicht den ganzen Roboter.
+Ab Werk gelten auf den Geräten dieselben Farben.
 
 ## Mitmachen
 
