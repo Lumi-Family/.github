@@ -30,7 +30,7 @@
 </picture>
 <h3>Lumi Voice</h3>
 <p>Ein Sprachsatellit zum Selberbauen, mit rundem Touchdisplay oder ohne. Ohne Display zeigt ein LED-Ring, was ich gerade tue, auf Wunsch mit Präsenzmelder.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display/blob/main/README.de.md"><b>Zum Projekt</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/">Flashen</a></p>
+<p><a href="https://github.com/lumi-family/lumi-voice/blob/main/README.de.md"><b>Zum Projekt</b></a> · <a href="https://lumi-family.github.io/lumi-voice/">Flashen</a></p>
 </td>
 <td align="center" valign="top" width="425">
 <picture>
@@ -76,6 +76,6 @@ Ab Werk gelten auf den Geräten dieselben Farben.
 
 ## Mitmachen
 
-Fehler gefunden oder eine Idee? [Schreib ein Issue](https://github.com/mohoel/home-assistant-voice-display/issues). Der Code steht unter der MIT-Lizenz, das Wake-Word-Modell „Hey Lumi“ unter CC BY-NC 4.0.
+Fehler gefunden oder eine Idee? [Schreib ein Issue](https://github.com/lumi-family/lumi-voice/issues). Der Code steht unter der MIT-Lizenz, das Wake-Word-Modell „Hey Lumi“ unter CC BY-NC 4.0.
 
 <sub>Unabhängiges Projekt, nicht verbunden mit Home Assistant oder Aqara / Lumi United.</sub>

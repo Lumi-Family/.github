@@ -30,7 +30,7 @@
 </picture>
 <h3>Lumi Voice</h3>
 <p>A voice satellite you build yourself, with a round touch display or without one. Without it, an LED ring shows what I'm doing, and you can add a presence sensor.</p>
-<p><a href="https://github.com/mohoel/home-assistant-voice-display"><b>View project</b></a> · <a href="https://mohoel.github.io/home-assistant-voice-display/">Flash it</a></p>
+<p><a href="https://github.com/lumi-family/lumi-voice"><b>View project</b></a> · <a href="https://lumi-family.github.io/lumi-voice/">Flash it</a></p>
 </td>
 <td align="center" valign="top" width="425">
 <picture>
@@ -76,6 +76,6 @@ Out of the box, the devices use the same colors.
 
 ## Join in
 
-Found a bug or have an idea? [Open an issue](https://github.com/mohoel/home-assistant-voice-display/issues). The code is MIT-licensed, the “Hey Lumi” wake word model is CC BY-NC 4.0.
+Found a bug or have an idea? [Open an issue](https://github.com/lumi-family/lumi-voice/issues). The code is MIT-licensed, the “Hey Lumi” wake word model is CC BY-NC 4.0.
 
 <sub>Independent project, not affiliated with Home Assistant or Aqara / Lumi United.</sub>
